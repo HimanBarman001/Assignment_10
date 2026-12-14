@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Warm Archival Paper, Charcoal Ink, 35mm Vermilion & Prussian Slate Palette */
+    --cv-paper: #f5f2eb;
+    --cv-card: #fffdf9;
+    --cv-sand: #eae2d2;
+    --cv-linen: #ebe5d8;
+    --cv-rule: #cfc5b2;
+    --cv-ink: #161513;
+    --cv-muted: #5c5850;
+    --cv-vermilion: #c83e2b;
+    --cv-prussian: #244c74;
+    --cv-ochre: #9a5b06;
+    --cv-sage: #256b4e;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--cv-paper);
+    color: var(--cv-ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--cv-paper);
+    min-height: 100vh;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.paper-card {
+  background-color: var(--cv-card);
+  border: 1px solid var(--cv-rule);
+  box-shadow: 0 2px 8px rgba(22, 21, 19, 0.05);
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(
+    90deg,
+    #ebe5d8 25%,
+    #e0d7c5 50%,
+    #ebe5d8 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite ease-in-out;
+}
+
+/* Clean warm scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ebe5d8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5bcab;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9a9181;
+}
